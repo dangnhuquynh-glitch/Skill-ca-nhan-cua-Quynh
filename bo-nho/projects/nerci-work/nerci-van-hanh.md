@@ -1,0 +1,70 @@
+---
+name: nerci-van-hanh
+description: Vận hành phòng khám NERCI: lịch hẹn, lịch BS/cử nhân (BS Hùng), báo cáo, thẻ lượt, CTV, bán thuốc/kho lẻ, MISA — đọc khi làm công cụ cho NERCI.
+sources: [cowork, chat]
+aliases: [NERCI, lịch NERCI]
+---
+- [stated] NERCI đang dùng Google Sheet để ghi nhận lịch hẹn khách và lịch làm việc bác sĩ, cử nhân; lịch thay đổi liên tục, quản lý thấy thủ công, khó kiểm soát
+- [stated] Tất cả nhân sự (bác sĩ, cử nhân, sale) đều nhập lịch hẹn
+- [stated] Khách đặt lịch qua nhiều kênh (Zalo, hotline, web...)
+- [stated] Phòng khám không dùng Google Workspace bản trả phí
+- [stated] Bác sĩ cần xem đầy đủ lịch trên điện thoại
+- [stated] Đã chọn làm trang web đặt lịch (Apps Script) nối Google Sheet; trong lúc đó nhân viên vẫn dùng file Sheet cũ
+- [stated] Quy tắc đặt lịch: mỗi bác sĩ tối đa 2 khách / 30 phút; khách VIP chiếm trọn 1 khung giờ, không được chèn
+- [stated] Mọi nhân sự thao tác cả trên điện thoại và máy tính; cần giao diện dễ tra cứu khách khi đến và dễ thấy lịch trùng khi đặt
+- [stated] Lịch bác sĩ cập nhật hàng tháng, chốt lịch hàng tuần, được điều chỉnh nếu phát sinh
+- [stated] Chốt lịch tuần sau vào thứ 6 hằng tuần; user và vài người được user cấp phép xếp/chốt/sửa lịch; lịch cử nhân theo cùng quy trình tháng → tuần → phát sinh
+- [stated] BS Hùng là bác sĩ KOL, BS Uyên có lịch học không cố định → lịch 2 bác sĩ này hay lộn xộn
+- [stated] Khi bác sĩ đổi ca mà đã có khách: muốn ghi nhận thông tin đổi ca và gợi ý bác sĩ thay thế
+- [stated] Vai trò bác sĩ: Khám chính (sale ưu tiên đặt lịch, tự xếp thêm khám gói); Khám hỗ trợ (chủ yếu khám gói, chừa lịch trống đỡ BS chính khi 2 khách cùng lúc/quá tải); BS KOL (BS Hùng) mở lịch cùng BS chính vào ngày BS Hùng đồng ý, ngày đã mở lịch thì khám cả VIP lẫn khách thường; các BS khác không khám chính/hỗ trợ nhưng vẫn hẹn được khám gói
+- [stated] Khám gói = dịch vụ theo dõi đồng hành cùng bệnh nhân, tái khám mỗi tuần
+- [stated] Mã loại khám: TT = mới trực tiếp, ONL = mới online, TKT/TKO = tái khám trực tiếp/online, TKGT/TKGO = tái khám gói trực tiếp/online; dự định thêm VIP_TT (mới VIP), VIP_TK (tái khám VIP)
+- [stated] BS không có ca vẫn có mặt giờ làm việc, nhận khám gói nhưng không nhận khám mới; BS khám chính tối đa 4 gói/ngày
+- [stated] BS hỗ trợ phải xếp lịch khám gói trước thứ 6; nguyên tắc chừa: 2 ca gói liên tục thì chừa 1 ca trống
+- [stated] Khách VIP được đặt bất kỳ lúc nào; user tự xếp BS khám VIP: BS Hùng, Hòa, Hải; tăng cường BS Vy, BS Mi khi 3 BS kia không sắp xếp được
+- [stated] Báo cáo hoạt động hằng tháng của NERCI lấy từ trang "Danh sách bệnh nhân" trong file Báo cáo dịch vụ tư vấn dinh dưỡng; nhân sự phải nhập tay lại và điền thêm thông tin sau khám → muốn liên kết với web lịch hẹn
+- [stated] Nhóm nguồn "KH mới phòng khám" gồm: KH giới thiệu, Trực tiếp, BS NERCI, CTV
+- [stated] NERCI có thẻ lượt (còn gọi là thẻ gia đình) dùng chung: tổng 5 lượt cho tất cả thành viên, có hạn dùng, không giới hạn thành viên; chỉ trừ cho khám/tái khám lẻ; trước đây chưa có sheet quản lý thẻ
+- [stated] Cộng tác viên (CTV) gửi khách mới cho phòng khám; sale chọn CTV khi đặt lịch; hoa hồng CTV tính theo % doanh thu
+- [stated] Có ca tái đăng ký gói không cần đặt lịch/ghi nhận trên hệ thống → nhân viên vẫn cần nhập/sửa tay Danh sách bệnh nhân
+- [stated] Khách có thể khám 1 lần rồi vài ngày sau (có thể sang tháng khác) mới đăng ký gói mà không đến lại; khách trả cả phí khám 1 lần + phí gói → thống kê là 2 dịch vụ
+- [stated] Khách đăng ký gói ngay trong buổi khám vẫn thu riêng phí khám và phí gói
+- [stated] Báo cáo chỉ cấp Leader được xem; nay chọn cả Sheet Leader riêng lẫn trang báo cáo trên web có mã Leader
+- [stated] Phân quyền web (10/2026): BS Vy, BS Hòa, CN Thoa duyệt lịch làm việc và lịch off; Sale gồm Thư, Uyên, Hạ chỉ ở cấp Sale; các BS/CN còn lại được xem báo cáo, tự đăng ký lịch làm việc, không được duyệt chốt lịch
+- [stated] Web điền Danh sách khám: ban đầu làm web riêng (mã riêng, thẻ lượt chuyển sang), sau đó quyết định gộp chung thành 1 web với web lịch hẹn; lịch tái khám gói (TKGT/TKGO) không tạo dòng trong Danh sách bệnh nhân
+- [stated] Báo cáo phòng chuyên môn gồm KPI gói & khách, hiệu suất cá nhân BS/CN, chất lượng chuyên môn, thẻ & lượt thẻ
+- [stated] Mua thẻ lượt không ghi thành dòng dịch vụ trong Danh sách bệnh nhân; thẻ quản lý riêng
+- [stated] Thẻ lượt có 2 hạng: thường và VIP (cùng mặc định 5 lượt, 12 tháng); thẻ VIP trừ cho khám VIP (VIP_TT, VIP_TK), thẻ thường trừ cho khám thường
+- [stated] NERCI bán thuốc/sản phẩm do kho tổng công ty cấp phát; cuối tuần không có thủ kho tổng nên phòng phải nợ hàng khách, ship thứ 2 bằng quỹ phòng → user đang làm quy trình + công cụ kho lẻ cho phòng khám (theo lô + HSD)
+- [stated] Kho lẻ hiện là tủ trưng bày, chưa cho bán; nhân viên kiểm tủ mỗi tuần vào sáng thứ 2, chỉ kiểm số lượng, HSD và vị trí (theo tầng/ngăn) – không kiểm lô, không cần đăng nhập
+- [stated] Tiền bán thuốc ghi nhận bằng scan đơn trên phần mềm MISA
+- [stated] Đang tối ưu bộ chỉ số OKR doanh thu phòng khám Q4/2026 (dịch vụ tư vấn lượt/thẻ/gói + bán sản phẩm) để giảm phụ thuộc lead Marketing, tăng doanh thu từ khách cũ và referral; mục tiêu Q4 doanh thu dịch vụ tư vấn đặt lại 1.300tr/tháng (có lúc chốt 1,2 tỷ; sau đó quyết định không cố định doanh thu Marketing — chỉ giữ lượng khách Marketing như hiện tại, tăng doanh thu bằng tỷ lệ chuyển đổi gói/thẻ để nâng giá trị đơn dịch vụ và khai thác dịch vụ trên khách cũ), tái gói đặt 20%; user chuẩn bị báo cáo cho BODs để đề xuất hạ mục tiêu vì bất khả thi; user tự cân đối nhân sự cho công suất
+- [stated] Giá khám lẻ hiện tại đã cập nhật lên 0,4tr/lượt
+- [stated] Nguồn khách phòng khám: mới (lead Marketing qua Sale; referral từ CTV, KH giới thiệu, nhân viên NERCI; walk-in) và cũ (tái khám/tái gói, KH cũ đăng ký gói mới, KH cũ mảng Đào tạo & Bán lẻ cross-sell qua phòng khám)
+- [stated] Định nghĩa của NERCI: "tái gói" = khách dùng xong gói quay lại mua gói tiếp (tính chung, không chia sớm/muộn); "gói mới trên khách cũ" = khách cũ chưa dùng gói nào, sau tái khám hoặc được chăm sóc ngược mới lên gói
+- [stated] Với khách cũ, ưu tiên chuyển đổi gói 3 tháng thay vì gói BS Hùng vì chênh lệch chi phí quá cao, khách khó chấp nhận
+- [stated] BOD có khả năng không duyệt hạ mục tiêu dịch vụ Q4 xuống ~2.530tr; user lập lại kế hoạch tối ưu đạt 3.000tr (so với mục tiêu cũ 3.900tr)
+- [stated] Không tự điền/ghi vào sheet Báo cáo (file Báo cáo dịch vụ tư vấn dinh dưỡng) cho đến khi user cho phép (10/2026)
+- [stated] Web vận hành NERCI đang cho nhân sự test, dự định chính thức triển khai đầu tháng 11/2026; khi triển khai user sẽ gửi lại danh sách data khách hàng
+- [stated] Muốn có tab quản lý gói trên web để nhân sự tra cứu như sheet "Theo dõi GÓI"; Bảo lưu không tính vào số ca đang theo dõi
+- [stated] Bác sĩ NERCI chia cấp L1, L2 (fulltime); user đang xây dựng vị trí Bác sĩ Khám và Tư vấn Dinh dưỡng Part-time (90% khám, tư vấn, quản lý gói; 10% truyền thông; học việc 1 tháng đầu, đạt mới khám độc lập) và chính sách chi trả cho vị trí này (10/2026)
+- [stated] Định mức lẻ dịch vụ: khám 1 lần 400k, thực đơn 1 tuần 600k, gói 1 tháng 3,9tr, gói 3 tháng 8,1tr
+- [stated] Cơ cấu chăm sóc gói/tháng: BS tái khám 4 buổi (~10–15 phút/buổi, nằm trong ca làm) + phản hồi Zalo 2–3 buổi/tuần (~10 phút/buổi); cử nhân chăm sóc 2 buổi (~5 phút/buổi) và làm thực đơn hằng tuần
+- [stated] Sếp muốn chi trả BS part-time 400k/ca (4h), 900k/ngày (8h liên tục), tính theo ca làm đã đăng ký (không theo ca khám); không hưởng KPI, chỉ hưởng % chiết khấu khi khách tái gói hoặc khách do BS đưa về (chiết khấu tái gói: 3% giá trị gói); user thấy chưa công bằng với BS fulltime (gánh nhiều gói hơn, quản lý, chiến lược, bài giảng)
+- [stated] Đang xây thêm hình thức Bác sĩ cộng tác (trình độ L3–L4): chỉ khám, tư vấn (15–20 phút/lượt, online hoặc offline), khách trả 700k/lượt; gói do BS fulltime chăm chính; gói Cao cấp dự kiến 15tr gồm 4–6 lần tái khám ngắn với BS cộng tác; user đề xuất chi trả theo hình thức chia sẻ doanh thu (10/2026)
+- [stated] Nhân sự phòng khám (10/2026): 5 bác sĩ (3 người cấp quản lý) và 9 cử nhân; thưởng KPI fulltime tính theo doanh thu chung của phòng (dịch vụ + sản phẩm, theo bậc % đạt mục tiêu), không tính theo từng gói chốt
+- [stated] BS fulltime hiện hưởng chiết khấu 7% cho khách do BS tự mang về; user dự định đề xuất nâng lên 10% vì chi phí Marketing đưa 1 khách về khoảng 400k (mới tính tới SQL); chỉ tiêu AOV sản phẩm đang chỉ theo dõi, chưa áp cho BS fulltime; học việc BS part-time không lương theo đồng thuận của nhân sự (10/2026)
+- [stated] Đang làm lại chính sách CTV/giới thiệu khách (10/2026), mảng Đào tạo giữ nguyên: nhóm CTV thống nhất 10% cho CTV Nhóm 1–3 (Nhóm 1 KH/học viên/cá nhân, Nhóm 2 BS/chuyên gia/giảng viên ngoài, Nhóm 3 nhân viên NERCI), kèm thưởng và khen thưởng hằng quý theo doanh thu (trước đó từng đề xuất BS chuyên gia 15%); hoa hồng tính trên dịch vụ phát sinh trong 10 ngày sau khám đầu; khách mới do KH cũ giới thiệu giảm 10% gói (CTV giới thiệu thì khách không được giảm); KH cũ giới thiệu thành công nhận voucher 400k cho dịch vụ khám + giảm 5% sản phẩm (tối đa 100k), được thống kê, vinh danh, tri ân
+- [stated] Đội BS (11/2026): BS Hùng L4 (KOL, 2 ngày khám/tuần, chỉ chăm gói VIP); BS Uyên L2 (100% khám, 2,5 ngày khám chính); BS Mi L2 (70% khám, 2 ngày khám chính, 30% truyền thông); BS Hải L3 (50% khám/50% đào tạo) và BS Hòa L3 (30% khám/70% quản lý) chỉ chăm gói, không mở ngày khám mới, cuối tuần tối đa 2 ngày/tháng; BS Vy L2 (40% khám/60% quản lý, khám chính 1 ngày, chăm tất cả gói); dự kiến thêm 1 BS mới L2 chỉ khám, chưa có kế hoạch cụ thể
+- [stated] KPI phòng (11/2026): dịch vụ 1,1 tỷ/tháng, sản phẩm 750tr/tháng; doanh thu dịch vụ cao nhất hiện đạt khoảng 600tr; user phân bổ KPI theo từng BS trong sheet "PHÂN BỔ KPI BÁC SĨ"
+- [stated] Hàng nông sản trưng bày của P.CM đang để ở 2 nơi: Phòng Chuyên môn và [[lanh]]; khi kiểm kho nông sản cần ghi vị trí Kho / Phòng Chuyên môn / Lành (11/2026)
+- [stated] User đang làm lại chính sách thưởng KPI cá nhân BS (11/2026, bổ sung thưởng phòng): kick DT cá nhân (dịch vụ + sản phẩm) và referral; áp dụng BS fulltime trừ BS Hùng + BS part-time; bản trước chưa khớp định hướng CoS, rắc rối, chi phí cao; CoS (Chief of Staff) hoạch định BS hưởng 5% DT dịch vụ lần đầu của khách mới do KH cũ giới thiệu; gói 3 tháng dành tháng cuối hướng dẫn khách tự chủ thực đơn nên tái gói không hẳn do hài lòng
+- [stated] Thế mạnh tệp khách BS: BS Mi mạnh về bệnh lý có thể lên gói; BS Vy, BS Hòa mạnh về trẻ em (khách trẻ em khó lên gói) → tỷ lệ chốt gói phụ thuộc tệp khách từng BS
+- [stated] Thưởng KPI BS (11/2026): muốn đồng bộ một mức chốt gói cho cả phòng, không phạt; quản lý hiện hưởng 150% suất chia thưởng tập thể phòng (user thấy còn thấp, đang tìm cách thưởng thêm cho quản lý); hoạt động giảng dạy của BS đã tính thưởng riêng; khách đến từ nội dung của BS đã hưởng 7% theo chính sách công ty; nhóm quản lý (tính thưởng quản lý) hiện chỉ có BS Vy, chưa có phụ cấp quản lý
+- [stated] BS Hải, BS Hòa đang gánh trực chủ nhật 2 ngày/tháng khi chưa có BS part-time; doanh thu ca chủ nhật trung bình chưa tới 15tr/ca (11/2026)
+- [stated] Đã có 4 BS part-time để san sẻ ngày khám và KPI; hướng tới 4 người gánh 20% doanh thu mỗi mảng (dịch vụ + sản phẩm), chia đều 5%/người; phân bổ lại KPI: giữ BS Hùng, BS Uyên, cắt BS Mi, giảm BS Hải, Hòa, Vy (11/2026)
+- [stated] User đang kiểm lệch tồn kho nông sản giữa thực tế và 2 phần mềm Pancake, MISA (11/2026)
+- [stated] Chính sách gói NERCI (11/2026): không hoàn tiền đã đóng trừ lý do bất khả kháng (nhập viện, tử vong…); bảo lưu gói được nhiều lần, cộng dồn tối đa 2 tháng; không cho khách hạ gói; khi được hoàn thì tính tiền hoàn = tiền đã đóng – phần đã dùng quy theo giá lẻ (buổi khám, tuần thực đơn); user đang soạn hợp đồng sử dụng dịch vụ gói (dùng chung mọi gói, Bên A là Viện NERCI)
+- [stated] Các vấn đề NERCI can thiệp theo gói: hội chứng ruột kích thích (IBS), suy thận, suy dinh dưỡng, thừa cân – béo phì; mỗi khách gói có kế hoạch/phác đồ dinh dưỡng riêng (11/2026)
+- [stated] Công ty chạy song song 2 phần mềm scan đơn Pancake và MISA; user chỉ được quyền xem đơn Pancake của nhân viên phòng chuyên môn (không xem đơn Sale), nên đối chiếu đơn chỉ làm cho P.CM (11/2026)
+- [stated] User tiếp tục đối soát đơn Misa – Pancake P.CM theo ngày, mỗi lần bổ sung thành sheet mới trong Google Sheet "PCM. Sửa đơn hàng" (11/2026)

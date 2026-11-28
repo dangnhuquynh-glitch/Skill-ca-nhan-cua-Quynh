@@ -1,11 +1,12 @@
-# Skill cá nhân (riêng tư)
+# Skill & bộ nhớ Claude của Quỳnh
 
-Kho lưu trữ các skill (kỹ năng) dùng với Claude.
+Kho lưu trữ các skill (kỹ năng) và bộ nhớ (memory) dùng với Claude.
 
 ## Skill tự tạo
 
 | Skill | Mô tả |
 |---|---|
+| [anatomy](skills-tu-tao/anatomy) | Vẽ hình minh họa isometric SVG tương tác, chi tiết cao, giải thích một ý tưởng kỹ thuật bằng một cỗ máy thật (kèm WebGL, 3D, in PDF A4). |
 | [cham-bai-thuyet-phuc](skills-tu-tao/cham-bai-thuyet-phuc) | Chấm bài viết bán hàng có sẵn (bài đăng, email, trang giới thiệu, tin nhắn chào hàng, hồ sơ năng lực) theo 7 nguyên tắc thuyết phục của Cialdini và câu mở đầu,  |
 | [dung-video-chuyen-nghiep](skills-tu-tao/dung-video-chuyen-nghiep) | Dựng và hậu kỳ video cho Lành/NERCI/phim Guru: cắt ghép, phụ đề tiếng Việt, intro/outro, khung tên, chữ chuyển động, nhạc, xuất nhiều tỉ lệ (9:16, 16:9, 1:1). D |
 | [gia-kim-thuat-marketing](skills-tu-tao/gia-kim-thuat-marketing) | Giải bài toán marketing/sản phẩm của Lành bằng tâm lý thay vì giảm giá hay tốn tiền (Rory Sutherland, sách Alchemy). Dùng khi: sản phẩm tốt mà bán chậm, bị chê  |
@@ -18,6 +19,25 @@ Kho lưu trữ các skill (kỹ năng) dùng với Claude.
 | [tro-ly-chanh-van-phong](skills-tu-tao/tro-ly-chanh-van-phong) | Bản tin buổi sáng, cập nhật lịch giữa ngày và tổng kết cuối ngày cho Bee (Thư ký CEO NERCI + quản lý Lành). Dùng khi nói: chào buổi sáng, gm, bản tin sáng, /cos |
 | [video-shotcraft](skills-tu-tao/video-shotcraft) | Làm video quảng bá/clip có chuyển động điện ảnh bằng Remotion theo bộ video-shotcraft (124 thẻ hiệu ứng, mẫu Ink Press, khớp nhạc, âm thanh). Dùng khi bạn muốn  |
 | [xuong-phat-minh-san-pham](skills-tu-tao/xuong-phat-minh-san-pham) | Nghĩ và kiểm định ý tưởng sản phẩm/dịch vụ mới cho Lành (món mới, gói tháng, hộp quà, Teabreak, chi nhánh…) qua 4 bước và 25 mô hình tư duy: nhu cầu, sáng tạo,  |
+
+## Bộ nhớ (thư mục `bo-nho/`)
+
+Bản sao bộ nhớ Claude ngày 28/11/2026. Không tự đồng bộ — muốn cập nhật thì nhờ Claude đẩy lại.
+
+| Thư mục | Nội dung |
+|---|---|
+| `profile.md`, `preferences.md` | Hồ sơ cá nhân và cách muốn Claude trả lời |
+| `people/` | Người liên quan |
+| `areas/` | Lành, NERCI (Cẩm nang NOURISH, lịch CEO, TikTok BS Hùng), kênh TikTok, phim Guru, quà Tết 2026, Thận khỏe – Chẳng độc hành, bảng lương part-time |
+| `projects/mo-chi-nhanh-moi/` | Project "Mở chi nhánh mới": Lành, thu chi quầy T1–T9/2026 |
+| `projects/mo-du-an-teabreak/` | Project "Mở dự án Teabreak" |
+| `projects/chinh-sach-referral/` | Project "Chính sách Referral" |
+| `projects/nerci-the-dong-hanh/` | NERCI – Thẻ Đồng Hành |
+| `projects/bai-giang-dinh-duong/` | Bài giảng khóa tư vấn dinh dưỡng NERCI |
+| `projects/nerci-work/` | Project "NERCI WORK": vận hành phòng khám |
+| `projects/lanh/` | Project "Lành" |
+| `projects/de-nghi-thanh-toan-thu-tien/` | Giấy đề nghị thanh toán, thu tiền mặt H&H |
+| `projects/tiktok-noi-dung/` | Nội dung TikTok: Lành, Ruột Biết Nói, BS Hùng |
 
 ## Skill có sẵn (Anthropic)
 
@@ -41,4 +61,4 @@ Kho lưu trữ các skill (kỹ năng) dùng với Claude.
 | [web-artifacts-builder](skills-co-san/web-artifacts-builder) | Suite of tools for creating elaborate, multi-component claude.ai HTML artifacts using modern frontend web technologies (React, Tailwind CSS, shadcn/ui). Use for |
 | [xlsx](skills-co-san/xlsx) | Use this skill any time a spreadsheet file is the primary input or output. This means any task where the user wants to: open, read, edit, or fix an existing .xl |
 
-Cập nhật: 17/11/2026
+Cập nhật: 28/11/2026
