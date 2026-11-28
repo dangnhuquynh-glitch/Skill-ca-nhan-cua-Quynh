@@ -20,6 +20,12 @@ Kho lưu trữ các skill (kỹ năng) và bộ nhớ (memory) dùng với Claud
 | [video-shotcraft](skills-tu-tao/video-shotcraft) | Làm video quảng bá/clip có chuyển động điện ảnh bằng Remotion theo bộ video-shotcraft (124 thẻ hiệu ứng, mẫu Ink Press, khớp nhạc, âm thanh). Dùng khi bạn muốn  |
 | [xuong-phat-minh-san-pham](skills-tu-tao/xuong-phat-minh-san-pham) | Nghĩ và kiểm định ý tưởng sản phẩm/dịch vụ mới cho Lành (món mới, gói tháng, hộp quà, Teabreak, chi nhánh…) qua 4 bước và 25 mô hình tư duy: nhu cầu, sáng tạo,  |
 
+## Skill cộng đồng
+
+| Skill | Mô tả |
+|---|---|
+| [cli-anything](skills-cong-dong/cli-anything) | Bản sao CLI-Anything (HKUDS, Apache-2.0): giúp AI điều khiển phần mềm như GIMP, Kdenlive, Shotcut, LibreOffice, Draw.io qua dòng lệnh; 70 skill CLI + phương pháp tạo CLI mới. Xem NGUON.md |
+
 ## Bộ nhớ (thư mục `bo-nho/`)
 
 Bản sao bộ nhớ Claude ngày 28/11/2026. Không tự đồng bộ — muốn cập nhật thì nhờ Claude đẩy lại.
