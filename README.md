@@ -25,6 +25,10 @@ Kho lưu trữ các skill (kỹ năng) và bộ nhớ (memory) dùng với Claud
 | Skill | Mô tả |
 |---|---|
 | [cli-anything](skills-cong-dong/cli-anything) | Bản sao CLI-Anything (HKUDS, Apache-2.0): giúp AI điều khiển phần mềm như GIMP, Kdenlive, Shotcut, LibreOffice, Draw.io qua dòng lệnh; 70 skill CLI + phương pháp tạo CLI mới. Xem NGUON.md |
+| [mattpocock-skills](skills-cong-dong/mattpocock-skills) | Matt Pocock (MIT): chief-of-staff, grill-me, grilling, retro, to-spec, to-tickets, implement-spec |
+| [humanizer](skills-cong-dong/humanizer) | blader (MIT): xóa dấu hiệu văn AI theo "Signs of AI writing" của Wikipedia |
+| [marketing-psychology](skills-cong-dong/marketing-psychology) | Corey Haines (MIT): 70+ nguyên tắc tâm lý marketing |
+| [anatomy-goc](skills-cong-dong/anatomy-goc) | Ryan (MIT): bản gốc skill anatomy (không gồm examples/) |
 
 ## Bộ nhớ (thư mục `bo-nho/`)
 
@@ -67,4 +71,4 @@ Bản sao bộ nhớ Claude ngày 28/11/2026. Không tự đồng bộ — muố
 | [web-artifacts-builder](skills-co-san/web-artifacts-builder) | Suite of tools for creating elaborate, multi-component claude.ai HTML artifacts using modern frontend web technologies (React, Tailwind CSS, shadcn/ui). Use for |
 | [xlsx](skills-co-san/xlsx) | Use this skill any time a spreadsheet file is the primary input or output. This means any task where the user wants to: open, read, edit, or fix an existing .xl |
 
-Cập nhật: 28/11/2026
+Cập nhật: 29/11/2026
