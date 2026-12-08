@@ -19,6 +19,7 @@ Kho lưu trữ các skill (kỹ năng) và bộ nhớ (memory) dùng với Claud
 | [quan-ly-cong-viec](skills-tu-tao/quan-ly-cong-viec) | Quản lý mục tiêu quý và danh sách việc cần làm của Bee trên Google Sheet, nhắc việc trễ hạn và bắt tay làm giúp. Dùng khi nói: việc cần làm, thêm việc, xong việ |
 | [tro-ly-chanh-van-phong](skills-tu-tao/tro-ly-chanh-van-phong) | Bản tin buổi sáng, cập nhật lịch giữa ngày và tổng kết cuối ngày cho Bee (Thư ký CEO NERCI + quản lý Lành). Dùng khi nói: chào buổi sáng, gm, bản tin sáng, /cos |
 | [video-shotcraft](skills-tu-tao/video-shotcraft) | Làm video quảng bá/clip có chuyển động điện ảnh bằng Remotion theo bộ video-shotcraft (124 thẻ hiệu ứng, mẫu Ink Press, khớp nhạc, âm thanh). Dùng khi bạn muốn  |
+| [viet-nhu-nguoi](skills-tu-tao/viet-nhu-nguoi) | Sửa văn tiếng Việt nghe như AI viết thành văn người thật, giữ nguyên nội dung (phỏng theo blader/humanizer, MIT). Dùng khi nói: viết như người, bớt giọng AI. |
 | [xuong-phat-minh-san-pham](skills-tu-tao/xuong-phat-minh-san-pham) | Nghĩ và kiểm định ý tưởng sản phẩm/dịch vụ mới cho Lành (món mới, gói tháng, hộp quà, Teabreak, chi nhánh…) qua 4 bước và 25 mô hình tư duy: nhu cầu, sáng tạo,  |
 
 ## Skill cộng đồng
