@@ -6,10 +6,12 @@ Kho lưu trữ các skill (kỹ năng) và bộ nhớ (memory) dùng với Claud
 
 | Skill | Mô tả |
 |---|---|
+| [agent-kenh-bs-hung](skills-tu-tao/agent-kenh-bs-hung) | Agent chạy cả chuỗi việc kênh TikTok/Facebook BS Hùng (NERCI): báo cáo, dựng clip từ live mới, lên lịch đăng, trả lời bình luận, có chốt duyệt. Dùng khi nói: chạy agent, việc kênh hôm nay, /agent-kenh. |
 | [anatomy](skills-tu-tao/anatomy) | Vẽ hình minh họa isometric SVG tương tác, chi tiết cao, giải thích một ý tưởng kỹ thuật bằng một cỗ máy thật (kèm WebGL, 3D, in PDF A4). |
 | [cham-bai-thuyet-phuc](skills-tu-tao/cham-bai-thuyet-phuc) | Chấm bài viết bán hàng có sẵn (bài đăng, email, trang giới thiệu, tin nhắn chào hàng, hồ sơ năng lực) theo 7 nguyên tắc thuyết phục của Cialdini và câu mở đầu,  |
 | [chuyen-web-len-vercel-supabase](skills-tu-tao/chuyen-web-len-vercel-supabase) | Chuyển web Google Apps Script/Google Sheet của bất kỳ dự án nào sang Vercel + Supabase, tự thao tác GitHub/Vercel/Supabase bằng trình duyệt và nạp dữ liệu cũ. Dùng khi nói: đưa web lên Vercel, chuyển web, nạp dữ liệu. |
 | [dung-video-chuyen-nghiep](skills-tu-tao/dung-video-chuyen-nghiep) | Dựng và hậu kỳ video cho Lành/NERCI/phim Guru: cắt ghép, phụ đề tiếng Việt, intro/outro, khung tên, chữ chuyển động, nhạc, xuất nhiều tỉ lệ (9:16, 16:9, 1:1). D |
+| [dung-clip-livestream-nerci](skills-tu-tao/dung-clip-livestream-nerci) | Cắt livestream BS Hùng/BS Hải (NERCI) thành clip TikTok/Facebook Reels theo phong cách đã duyệt: kịch bản, đồng bộ tiếng–hình, phụ đề, thẻ minh họa, màn kết, kiểm tra, caption. Kèm toàn bộ code dựng (scripts/). |
 | [gia-kim-thuat-marketing](skills-tu-tao/gia-kim-thuat-marketing) | Giải bài toán marketing/sản phẩm của Lành bằng tâm lý thay vì giảm giá hay tốn tiền (Rory Sutherland, sách Alchemy). Dùng khi: sản phẩm tốt mà bán chậm, bị chê  |
 | [giang-de-hieu](skills-tu-tao/giang-de-hieu) | Giải thích một vấn đề cho Bee hiểu thật (tài liệu, quy trình, số liệu, công cụ, code, kiến thức dinh dưỡng…): ngắn trước, sâu dần theo nhịp. Dùng khi nói: dạy t |
 | [hoi-dong-co-van](skills-tu-tao/hoi-dong-co-van) | Họp hội đồng cố vấn ảo (Tài chính, Marketing, Bán hàng, Vận hành, Nhân sự, Pháp lý…) để phân tích một quyết định lớn cho Lành hoặc NERCI rồi chốt hành động. Dùn |
